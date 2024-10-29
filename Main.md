@@ -3,6 +3,7 @@
 ## 구성 요소
 
 > 클라이언트 : HTML / CSS / Javascript 기반 로그인 페이지(이메일 인증)
+
 > 서버 : Java기반 Spring Framework
 
 ## 기능
