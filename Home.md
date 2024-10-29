@@ -1,1 +1,19 @@
-Welcome to the 2024Scheduler wiki!
+# **2024Scheduler**
+
+## 구성 요소
+
+> 클라이언트 : HTML / CSS / Javascript 기반 로그인 페이지(이메일 인증)
+
+> 서버 : Java기반 Spring Framework
+
+## 기능
+
+* 여러 기준으로 정렬 가능
+* 사진/그림을 활용한 일정 등록
+* 화면 하단에 날짜 순으로 일정 정리
+
+## 기여자
+
+FrontEnd : 
+
+BackEnd : 
