@@ -14,6 +14,6 @@
 
 ## 기여자
 
-FrontEnd : 
+FrontEnd : 이일호, 박성현, 신승준, 전성재, 조상현
 
 BackEnd : 
