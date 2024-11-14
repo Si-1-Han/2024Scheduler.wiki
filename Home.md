@@ -14,6 +14,6 @@
 
 ## 기여자
 
-FrontEnd : [이일호](https://github.com/KimIl0207), [박성현](https://github.com/park-02), [신승준](https://github.com/SSJ0427/), [전성재](https://github.com/SeongJJ02), [조상현](https://github.com/csh6779)
+FrontEnd : [이일호](https://github.com/KimIl0207)(react), [박성현](https://github.com/park-02)(html), [신승준](https://github.com/SSJ0427/)(html), [전성재](https://github.com/SeongJJ02)(html), [조상현](https://github.com/csh6779)(html)
 
 BackEnd : [한시원](https://githum.com/Si-1-Han)
