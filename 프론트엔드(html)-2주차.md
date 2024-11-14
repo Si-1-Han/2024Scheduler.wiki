@@ -16,7 +16,7 @@
 8. 일정추가에 시간기능 구현
 9. 북마크 기능
 ---
-# 실행 화면
+# [실행 화면](#실행-화면)
 
 - 전체
 ![image](https://github.com/user-attachments/assets/e4812d31-1be7-40cc-9fbe-d79ace6fc310)
