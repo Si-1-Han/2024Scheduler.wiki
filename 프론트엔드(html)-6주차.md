@@ -12,7 +12,7 @@
 # [실행 화면](#실행-화면)
 
 - **전체**
-![image](https://github.com/user-attachments/assets/a9fc112b-1b70-4bcc-af39-f3fa027e3868)
+![image](https://github.com/user-attachments/assets/9d179837-83d5-45b7-9b16-85e297d78a49)
 
 ---
 
@@ -20,21 +20,21 @@
 
 1. 로그인
 
-![image](https://github.com/user-attachments/assets/5ca73ced-50ce-414b-96c7-202ae9a25021)
+![image](https://github.com/user-attachments/assets/e263ce80-f7a2-4b56-9c9b-b6b3de6bddcb)
 
-localStorage속 user에 저장되어있는 username(ID), password(password)와 입력한 것과 비교하여 true인 경우 캘린더로 넘어가게 함
+localStorage속 user에 저장되어있는 학번과 비밀번호를 확인하여 캘린더로 넘어가게 함
 
 2. 회원가입
 
-![image](https://github.com/user-attachments/assets/caf15019-fdfb-41c6-9c83-6b92771fc9d7)
+![image](https://github.com/user-attachments/assets/43d0e35d-1b46-4cef-9ebe-a791c6e3de75)
 
 기본적인 회원가입 화면
 
-![image](https://github.com/user-attachments/assets/81fa3b5b-0fa3-46bc-8b62-d5020a8c305a)
+![image](https://github.com/user-attachments/assets/b6b28328-4d52-47b0-b2ea-47cc23d919b2)
 
-아이디, 비밀번호, 이름, 학번을 입력 받아 localStorage에 저장된 user라는 key에 vaule값으로 저장
+아이디(학번), 비밀번호, 이름, 이메일, 전화번호을 입력 받아 localStorage에 저장된 user라는 key에 value값으로 저장
 
-![image](https://github.com/user-attachments/assets/7e1bbdc9-ee80-4b11-b611-bd93ed257497)
+![image](https://github.com/user-attachments/assets/546ed6f2-a335-4f9c-916e-5e6242eca6df)
 
 
 
